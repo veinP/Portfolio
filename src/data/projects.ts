@@ -432,6 +432,131 @@ export const projects: ProjectItem[] = [
       demoCardLabel: "Play on itch.io",
     },
   },
+  {
+    slug: "stillness",
+    title: "StillNess",
+    role: "Full-Stack Developer",
+    shortDescription:
+      "A full-stack meditation and wellness session booking platform built across Web, Android Mobile, and a Spring Boot REST API.",
+    overview:
+      "StillNess is a full-stack meditation and wellness session booking platform built across Web, Android Mobile, and a Spring Boot REST API (IT342). Users can discover, book, and pay for mindfulness, yoga, and breathwork sessions, while instructors and administrators manage sessions, track attendees, and review payments from a dedicated portal.",
+    problem:
+      "Coordinating wellness class discovery, spot reservations, payments, and instructor rosters across both web and mobile clients often fragments user experience when authentication, booking states, and admin management live in disconnected tools.",
+    solution:
+      "Built a unified Spring Boot REST API backing both Web and Android clients — featuring JWT + refresh token authentication, Google OAuth2 sign-in, Stripe sandbox checkout, SMTP email notifications, and role-based Instructor/Admin portals.",
+    contributions: [
+      "Implemented email/password authentication with JWT + refresh tokens, Google OAuth2 sign-in, and role-based access control (ROLE_USER vs. ROLE_INSTRUCTOR).",
+      "Built session discovery and detail views showcasing session type, schedule, capacity, location, pricing, instructor info, thumbnails, and daily mindfulness quotes.",
+      "Integrated Stripe (sandbox) checkout for session bookings alongside personal booking management and automated SMTP email notifications.",
+      "Developed the Instructor / Admin Portal for creating and updating sessions, tracking attendees, and monitoring payments.",
+    ],
+    process: [
+      {
+        step: "01. Auth & Role Architecture",
+        detail:
+          "Designed secure JWT + refresh token flows, Google OAuth2 login, and strict ROLE_USER and ROLE_INSTRUCTOR route permissions.",
+      },
+      {
+        step: "02. Session Discovery & Booking Flow",
+        detail:
+          "Built searchable wellness session listings, detail pages, daily mindfulness quotes, and real-time seat reservation workflows.",
+      },
+      {
+        step: "03. Payments & Notifications",
+        detail:
+          "Integrated Stripe sandbox checkout and SMTP email confirmations so learners receive immediate booking updates.",
+      },
+      {
+        step: "04. Instructor & Admin Portal",
+        detail:
+          "Created management views for sessions, attendee rosters, and payment monitoring across Web and Android clients.",
+      },
+    ],
+    technologies: [
+      "Java",
+      "Spring Boot",
+      "REST APIs",
+      "React",
+      "Android",
+      "Google OAuth2",
+      "JWT",
+      "Stripe",
+    ],
+    categories: ["Software Development", "UI/UX Design"],
+    filterMatches: ["Software Development", "UI/UX Design"],
+    thumbnail: "/images/projects/stillness-cover.svg",
+    screenshots: [
+      {
+        src: "/images/projects/stillness-cover.svg",
+        alt: "StillNess wellness platform placeholder",
+        caption: "Replace with StillNess web/mobile screenshots or logo.",
+        isPlaceholder: true,
+      },
+    ],
+  },
+  {
+    slug: "mediserve",
+    title: "MediServe",
+    role: "Project Manager & Full-Stack Developer",
+    shortDescription:
+      "A Django barangay community health portal giving residents — especially senior citizens and PWDs — online access to free medicines, priority queuing, and delivery tracking.",
+    overview:
+      "MediServe is a Django 5.2 barangay community health portal designed to give residents — especially senior citizens, PWDs, and low-income households — streamlined online access to free medicines, delivery tracking, and health advisories, while equipping health center staff with modular tools to manage FEFO inventory, priority queues, orders, and announcements.",
+    problem:
+      "Barangay residents — particularly senior citizens and PWDs — often face long in-person queues and limited visibility into free medicine availability, while health center staff must manually track expiring batches, enforce safety limits, and coordinate deliveries.",
+    solution:
+      "Built a 6-app modular Django 5.2 portal backed by PostgreSQL on Supabase (deployed via Gunicorn + WhiteNoise on Render) featuring ID-verified Senior/PWD priority queuing, FEFO batch inventory with safety policy enforcement, live delivery tracking, 30-day auto-archiving health advisories, and staff analytics.",
+    contributions: [
+      "Led project management and full-stack architecture across 6 modular Django apps (accounts, medicine, orders, announcements, analytics, and adminpanel).",
+      "Built custom email-based role accounts with barangay address fields and Senior Citizen, PWD, and Barangay ID uploads.",
+      "Implemented FEFO (First-Expired, First-Out) batch inventory tracking with safety rules blocking antibiotics, restricting orders to non-prescription medicines, enforcing 3-day/1-week supply caps, and flagging batches expiring within 30 days.",
+      "Engineered Priority Queuing that automatically places verified Senior Citizen and PWD requests ahead of regular orders, plus multi-stage delivery tracking, staff announcements, and analytics dashboards.",
+    ],
+    process: [
+      {
+        step: "01. Modular Architecture & Accounts",
+        detail:
+          "Structured MediServe into 6 Django apps with custom email-based user/admin accounts, full address data, and ID document uploads.",
+      },
+      {
+        step: "02. FEFO Inventory & Safety Rules",
+        detail:
+          "Implemented Medicine and MedicineBatch models enforcing First-Expired First-Out dispensing, antibiotic blocking, supply caps, and 30-day expiry alerts.",
+      },
+      {
+        step: "03. Priority Queue & Delivery Tracking",
+        detail:
+          "Built automated Senior/PWD priority queuing, order lifecycle tracking (Pending to Completed), driver assignment, and resident delivery updates.",
+      },
+      {
+        step: "04. Advisories, Analytics & Deployment",
+        detail:
+          "Added auto-archiving health advisories, staff analytics dashboards, PostgreSQL via Supabase, and production deployment with Gunicorn + WhiteNoise on Render.",
+      },
+    ],
+    technologies: [
+      "Python",
+      "Django 5.2",
+      "PostgreSQL",
+      "Supabase",
+      "HTML/CSS/JS",
+      "Gunicorn",
+      "WhiteNoise",
+      "Render",
+    ],
+    categories: ["Project Management", "Software Development"],
+    filterMatches: ["Project Management", "Software Development"],
+    thumbnail: "/images/projects/mediserve-cover.svg",
+    screenshots: [
+      {
+        src: "/images/projects/mediserve-cover.svg",
+        alt: "MediServe community health portal placeholder",
+        caption: "Replace with MediServe portal screenshots or logo.",
+        isPlaceholder: true,
+      },
+    ],
+    isPrimaryPM: true,
+  },
 ];
 
 export function getProjectBySlug(slug: string): ProjectItem | undefined {
