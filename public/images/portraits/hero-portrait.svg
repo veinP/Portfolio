@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 780" fill="none">
+  <rect width="640" height="780" fill="#E8E8E4"/>
+  <rect x="24" y="24" width="592" height="732" stroke="#292929" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <circle cx="320" cy="275" r="82" stroke="#292929" stroke-opacity="0.28" stroke-width="2" fill="#F8F8F6"/>
+  <path d="M188 530C188 446 247 390 320 390C393 390 452 446 452 530" stroke="#292929" stroke-opacity="0.28" stroke-width="2" fill="#F8F8F6"/>
+  <rect x="206" y="588" width="228" height="36" rx="4" fill="#292929"/>
+  <text x="320" y="611" text-anchor="middle" fill="#F8F8F6" font-family="system-ui, sans-serif" font-size="13" font-weight="600" letter-spacing="1.5">PORTRAIT PLACEHOLDER</text>
+  <text x="320" y="654" text-anchor="middle" fill="#737373" font-family="system-ui, sans-serif" font-size="13">Replace public/images/portraits/hero-portrait.svg</text>
+  <text x="320" y="676" text-anchor="middle" fill="#737373" font-family="system-ui, sans-serif" font-size="12">Recommended: Grayscale portrait (4:5 ratio)</text>
+</svg>

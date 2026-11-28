@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" fill="none">
+  <rect width="1000" height="620" fill="#E7E7E3"/>
+  <rect x="28" y="28" width="944" height="564" stroke="#292929" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="8 8"/>
+  <circle cx="870" cy="140" r="56" fill="#F5B21B" fill-opacity="0.88"/>
+  <rect x="76" y="92" width="180" height="12" rx="2" fill="#292929" fill-opacity="0.16"/>
+  <rect x="76" y="118" width="120" height="12" rx="2" fill="#292929" fill-opacity="0.1"/>
+  <rect x="325" y="234" width="350" height="152" rx="4" fill="#F8F8F6" stroke="#292929" stroke-opacity="0.18" stroke-width="1.5"/>
+  <text x="500" y="292" text-anchor="middle" fill="#292929" font-family="system-ui, sans-serif" font-size="18" font-weight="800" letter-spacing="1.6">PRESENTATION DESIGN</text>
+  <text x="500" y="326" text-anchor="middle" fill="#737373" font-family="system-ui, sans-serif" font-size="15">16:10 Pitch Deck Slide Slot</text>
+  <text x="500" y="358" text-anchor="middle" fill="#292929" font-family="system-ui, sans-serif" font-size="12" font-weight="600">REPLACEABLE PLACEHOLDER</text>
+  <text x="500" y="562" text-anchor="middle" fill="#737373" font-family="system-ui, sans-serif" font-size="13">public/images/creative/presentation-design-placeholder.svg</text>
+</svg>
