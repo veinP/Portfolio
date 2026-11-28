@@ -484,15 +484,18 @@ export const projects: ProjectItem[] = [
     ],
     categories: ["Software Development", "UI/UX Design"],
     filterMatches: ["Software Development", "UI/UX Design"],
-    thumbnail: "/images/projects/stillness-cover.svg",
+    thumbnail: "/images/projects/stillness-cover.png",
     screenshots: [
       {
-        src: "/images/projects/stillness-cover.svg",
-        alt: "StillNess wellness platform placeholder",
-        caption: "Replace with StillNess web/mobile screenshots or logo.",
-        isPlaceholder: true,
+        src: "/images/projects/stillness-cover.png",
+        alt: "StillNess wellness platform brand cover",
+        caption: "StillNess — meditation and wellness session booking platform.",
+        isPlaceholder: false,
       },
     ],
+    links: {
+      demo: "https://still-ness.vercel.app/",
+    },
   },
   {
     slug: "mediserve",
