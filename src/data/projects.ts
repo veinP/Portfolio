@@ -349,6 +349,9 @@ export const projects: ProjectItem[] = [
       caption:
         "Video pitch presentation for ReserBayan at Cebu SolutionsFest 2026.",
     },
+    links: {
+      demo: "https://reserbayan.vercel.app/",
+    },
     year: "2026",
   },
   {

@@ -4,7 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowUpRight, Award } from "lucide-react";
+import { ArrowUpRight, Award, ExternalLink } from "lucide-react";
 import { Reveal } from "@/components/MotionPrimitives";
 import {
   portfolioFilters,
@@ -165,7 +165,7 @@ export function PortfolioSection() {
                       ))}
                     </div>
 
-                    <div className="mt-5 border-t border-charcoal/15 pt-4">
+                    <div className="mt-5 flex items-center justify-between gap-4 border-t border-charcoal/15 pt-4">
                       <Link
                         href={`/projects/${project.slug}`}
                         className="inline-flex items-center gap-1.5 text-sm font-bold text-charcoal transition-colors hover:text-mustard-hover"
@@ -176,6 +176,20 @@ export function PortfolioSection() {
                           aria-hidden="true"
                         />
                       </Link>
+                      {project.links?.demo && (
+                        <a
+                          href={project.links.demo}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 rounded-sm bg-mustard px-3 py-1.5 text-xs font-bold text-charcoal transition-colors hover:bg-mustard-hover"
+                        >
+                          <span>Live Site</span>
+                          <ExternalLink
+                            className="h-3.5 w-3.5"
+                            aria-hidden="true"
+                          />
+                        </a>
+                      )}
                     </div>
                   </div>
                 </div>
