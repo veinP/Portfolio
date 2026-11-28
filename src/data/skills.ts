@@ -21,6 +21,32 @@ export const skillsSectionCopy = {
     "Combining organization, technical knowledge, and creativity to build meaningful digital experiences.",
 };
 
+export interface EducationInfo {
+  school: string;
+  degree: string;
+  period: string;
+  location: string;
+  gpa: string;
+  organization: string;
+  languages: string[];
+  interests: string[];
+}
+
+export const educationInfo: EducationInfo = {
+  school: "Cebu Institute of Technology – University",
+  degree: "Bachelor of Science in Information Technology",
+  period: "Aug. 2023 – Jun. 2027",
+  location: "Cebu City, Philippines",
+  gpa: "4.54 / 5.0",
+  organization: "CCS Computer Students Society",
+  languages: ["English", "Filipino"],
+  interests: [
+    "IT Project Management",
+    "Product Development",
+    "Game Development",
+  ],
+};
+
 export const skillCards: SkillCard[] = [
   {
     id: "project-management",
@@ -29,9 +55,9 @@ export const skillCards: SkillCard[] = [
     summary:
       "Leading teams from concept to delivery with clear structure.",
     capabilities: [
+      "Project leadership",
       "Project coordination",
       "Team collaboration",
-      "Project documentation",
       "Project presentation",
     ],
     featured: true,
@@ -45,7 +71,7 @@ export const skillCards: SkillCard[] = [
     capabilities: [
       "Frontend development",
       "Full-stack development",
-      "Web and mobile applications",
+      "AI/ML & system integration",
     ],
   },
   {
@@ -53,12 +79,12 @@ export const skillCards: SkillCard[] = [
     title: "Graphic Design",
     icon: "palette",
     summary:
-      "Creating clear visuals, pitch decks, and digital graphics.",
+      "Creating clear visuals, branding, and digital graphics.",
     capabilities: [
-      "Visual communication",
-      "Presentation design",
-      "Digital graphics",
+      "Branding & visual identity",
+      "Social media graphics",
       "Creative assets",
+      "Visual effects & audio",
     ],
   },
   {
@@ -66,17 +92,16 @@ export const skillCards: SkillCard[] = [
     title: "UI/UX Design",
     icon: "layout",
     summary:
-      "Designing clean, user-friendly flows and interfaces.",
+      "Designing clean, user-friendly flows and wireframes.",
     capabilities: [
-      "Wireframing",
+      "Application wireframing",
       "Interface design",
       "User-centered design",
     ],
   },
 ];
 
-// Confirmed technologies and tools referenced in the project portfolio.
-// Update this list to add any additional confirmed tools from your resume.
+// Confirmed technologies and tools directly from Vein's resume.
 export const confirmedTechGroups: TechGroup[] = [
   {
     category: "Web & Mobile",
@@ -92,12 +117,13 @@ export const confirmedTechGroups: TechGroup[] = [
   },
   {
     category: "Backend & Data",
-    items: ["Java", "Spring Boot", "REST APIs", "MySQL", "Render"],
+    items: ["Java", "Spring Boot", "MySQL", "Render"],
   },
   {
-    category: "AI, Games & Hardware",
+    category: "AI/ML, Games & Hardware",
     items: [
-      "Roboflow",
+      "AI/ML Integration",
+      "Roboflow API",
       "Llama 3.3 LLM",
       "Lua",
       "LÖVE2D",

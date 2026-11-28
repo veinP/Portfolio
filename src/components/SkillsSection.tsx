@@ -1,9 +1,10 @@
 "use client";
 
-import { Code2, KanbanSquare, LayoutTemplate, Palette } from "lucide-react";
+import { Code2, GraduationCap, KanbanSquare, LayoutTemplate, Palette } from "lucide-react";
 import { Reveal } from "@/components/MotionPrimitives";
 import {
   confirmedTechGroups,
+  educationInfo,
   skillCards,
   skillsSectionCopy,
   type SkillIconName,
@@ -108,6 +109,50 @@ export function SkillsSection() {
                   </div>
                 </div>
               ))}
+            </div>
+          </div>
+        </Reveal>
+
+        {/* Compact Education & Academic Credentials Strip */}
+        <Reveal delay={0.22} className="mt-6">
+          <div className="rounded-sm border border-charcoal/15 bg-offwhite p-6 sm:p-8">
+            <div className="flex flex-col justify-between gap-6 md:flex-row md:items-center">
+              <div className="flex items-start gap-4">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-sm bg-mustard text-charcoal">
+                  <GraduationCap className="h-5 w-5" aria-hidden="true" />
+                </span>
+                <div>
+                  <p className="text-[11px] font-bold tracking-[0.2em] text-muted uppercase">
+                    Education &middot; {educationInfo.period}
+                  </p>
+                  <h3 className="mt-1 text-base font-extrabold text-charcoal sm:text-lg">
+                    {educationInfo.degree}
+                  </h3>
+                  <p className="text-sm text-muted">
+                    {educationInfo.school} &middot; {educationInfo.organization}
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex flex-wrap items-center gap-4 border-t border-charcoal/10 pt-4 md:border-t-0 md:border-l md:pt-0 md:pl-6">
+                <div>
+                  <p className="text-[11px] font-bold tracking-wider text-muted uppercase">
+                    GPA
+                  </p>
+                  <p className="text-lg font-extrabold text-charcoal">
+                    {educationInfo.gpa}
+                  </p>
+                </div>
+                <div className="h-8 w-px bg-charcoal/12" aria-hidden="true" />
+                <div>
+                  <p className="text-[11px] font-bold tracking-wider text-muted uppercase">
+                    Languages
+                  </p>
+                  <p className="text-sm font-semibold text-charcoal">
+                    {educationInfo.languages.join(", ")}
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </Reveal>

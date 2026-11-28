@@ -80,20 +80,20 @@ export const projects: ProjectItem[] = [
   {
     slug: "prism",
     title: "PRISM",
-    role: "Project Manager",
+    role: "Project Manager & AI Model Developer",
     shortDescription:
-      "An AI-driven Android application designed to support nursing injection skills assessment using computer vision and AI-generated feedback.",
+      "An AI-driven Android application for nursing injection skills assessment at CIT-U using computer vision and AI-generated feedback.",
     overview:
-      "PRISM is an AI-assisted Android mobile application created to support nursing students and instructors during injection skills assessment. By combining computer vision detection with structured, AI-generated feedback, the platform helps standardize practice evaluation and reinforce clinical technique.",
+      "PRISM is an AI-driven Android mobile application developed at Cebu Institute of Technology – University to support nursing injection skills assessment. By combining custom-trained computer vision models with structured, AI-generated feedback, the app helps evaluate hands-on clinical technique consistently.",
     problem:
       "Evaluating hands-on nursing injection procedures requires close instructor observation, which can be time-intensive in large student cohorts and makes timely, repeatable formative feedback difficult to scale.",
     solution:
-      "The team developed a mobile workflow built with Flutter that analyzes injection technique through Roboflow computer vision models and synthesizes clear, actionable assessment guidance powered by Llama 3.3 LLM.",
+      "Developed a Flutter Android application powered by a custom-trained Roboflow API computer vision model and Llama 3.3 LLM to detect injection steps and generate clear, actionable assessment feedback.",
     contributions: [
-      "Led overall project planning, milestone coordination, and cross-functional alignment between technical development and UI/UX workstreams.",
-      "Organized project documentation, pitch materials, and competition deliverables for Wildcat Innovation Labs.",
-      "Facilitated team communication, scope prioritization, and sprint check-ins to keep the prototype on schedule for PitchPerfect 2026.",
-      "Presented the product vision, user workflow, and value proposition to judges.",
+      "Led overall development, milestone planning, and cross-functional team coordination for the AI-driven Android application at CIT-U.",
+      "Contributed to custom computer vision model training using the Roboflow API.",
+      "Designed application wireframes to keep student practice capture and feedback review intuitive.",
+      "Prepared pitch deliverables and presented PRISM at Pitch Perfect 2026, earning 1st Runner-Up.",
     ],
     process: [
       {
@@ -102,22 +102,22 @@ export const projects: ProjectItem[] = [
           "Defined core assessment requirements, team roles, and realistic deliverables for the mobile prototype.",
       },
       {
-        step: "02. Interface & Workflow Design",
+        step: "02. Wireframing & Workflow Design",
         detail:
-          "Coordinated user-centered screens so nursing learners could easily capture practice sessions and review structured feedback.",
+          "Designed application wireframes so nursing students and instructors could easily run assessments and review structured feedback.",
       },
       {
-        step: "03. AI & Mobile Integration",
+        step: "03. AI Model Training & Integration",
         detail:
-          "Tracked integration progress across Flutter, Roboflow computer vision inference, and Llama 3.3 LLM feedback generation.",
+          "Trained custom computer vision models via the Roboflow API and coordinated integration with Flutter and Llama 3.3 LLM.",
       },
       {
         step: "04. Pitch & Validation",
         detail:
-          "Prepared presentation decks, demo scripts, and Q&A readiness for PitchPerfect 2026.",
+          "Prepared presentation decks, demo scripts, and Q&A readiness for Pitch Perfect 2026 at Wildcat Innovation Labs.",
       },
     ],
-    technologies: ["Flutter", "Roboflow", "Llama 3.3 LLM"],
+    technologies: ["Flutter", "Roboflow API", "Llama 3.3 LLM"],
     categories: ["Project Management", "Software Development", "UI/UX Design"],
     filterMatches: [
       "Project Management",
@@ -183,9 +183,10 @@ export const projects: ProjectItem[] = [
     solution:
       "Engineered an Arduino Uno–based remote-controlled boat programmed in C++ via Arduino IDE, integrating temperature, pH, and TDS sensors for mobile water quality readings.",
     contributions: [
-      "Coordinated research milestones, team responsibilities, hardware testing schedules, and paper documentation.",
-      "Assisted in system development, Arduino C++ programming, and multi-sensor integration.",
-      "Led research presentation preparation, poster design coordination, and oral defense delivery at the Annual Research Congress.",
+      "Managed project development, research milestones, team responsibilities, and documentation.",
+      "Contributed to system implementation, Arduino C++ programming, and multi-sensor integration.",
+      "Conducted performance testing and cost-benefit analysis to evaluate prototype viability.",
+      "Presented the research and poster at the Annual Research Congress (July 2023), winning First Place in three categories.",
     ],
     process: [
       {
@@ -269,17 +270,17 @@ export const projects: ProjectItem[] = [
     title: "ReserBayan",
     role: "Frontend Developer",
     shortDescription:
-      "A role-based civic platform that digitizes barangay document requests and streamlines administrative approvals.",
+      "A role-based civic platform supporting 30 barangay document types and automated administrative approvals.",
     overview:
-      "ReserBayan is a civic-tech web application built to modernize how barangay residents request official documents and how local officials review and approve them through role-based dashboards.",
+      "ReserBayan is a role-based civic platform built to modernize barangay services, supporting 30 barangay document types and automating administrative approval workflows for residents and local officials.",
     problem:
-      "Paper-based barangay document processing often leads to long queues, unclear request statuses, and manual record-keeping bottlenecks.",
+      "Paper-based barangay document processing often leads to long queues, unclear request statuses, and manual record-keeping bottlenecks across dozens of certificate and clearance types.",
     solution:
-      "Developed a responsive, role-based web interface with Next.js, React, Tailwind CSS, and Framer Motion connected to a Spring Boot and MySQL backend to digitize document submissions and approval workflows.",
+      "Developed a responsive, role-based web interface with Next.js, React, Tailwind CSS, and Framer Motion connected to a Spring Boot and MySQL backend to digitize 30 barangay document workflows and automate approvals.",
     contributions: [
-      "Built responsive, accessible frontend interfaces for resident requests and role-based administrative workflows.",
-      "Implemented clean UI components and smooth micro-interactions using Tailwind CSS and Framer Motion.",
-      "Collaborated with backend developers to integrate Spring Boot and MySQL APIs ahead of Cebu SolutionsFest 2026.",
+      "Contributed to frontend development of role-based interfaces supporting 30 barangay document types.",
+      "Built responsive UI components and smooth interactions for automated administrative approval flows using Next.js, React, Tailwind CSS, and Framer Motion.",
+      "Collaborated with backend developers to integrate Spring Boot and MySQL APIs, earning Top 10 Finalist recognition in the Student Track of Cebu SolutionsFest 2026.",
     ],
     process: [
       {
@@ -308,9 +309,9 @@ export const projects: ProjectItem[] = [
     ],
     categories: ["Software Development", "UI/UX Design"],
     filterMatches: ["Software Development", "UI/UX Design"],
-    achievement: "Student Track Finalist — Cebu SolutionsFest 2026",
-    achievementBadge: "Finalist · Cebu SolutionsFest 2026",
-    achievements: ["Student Track Finalist — Cebu SolutionsFest 2026"],
+    achievement: "Top 10 Finalist (Student Track) — Cebu SolutionsFest 2026",
+    achievementBadge: "Top 10 Finalist · Cebu SolutionsFest 2026",
+    achievements: ["Top 10 Finalist (Student Track) — Cebu SolutionsFest 2026"],
     thumbnail: "/images/projects/reserbayan-cover.png",
     thumbnailFit: "contain",
     screenshots: [
@@ -342,7 +343,7 @@ export const projects: ProjectItem[] = [
     ],
     pitchVideo: {
       type: "embed",
-      src: "https://www.youtube.com/embed/CSz3v4WSpW0",
+      src: "https://www.youtube.com/embed/iRanegHT56k",
       label: "Video Pitch",
       title: "ReserBayan — Video Pitch (Cebu SolutionsFest 2026)",
       caption:
@@ -353,14 +354,14 @@ export const projects: ProjectItem[] = [
   {
     slug: "featherless",
     title: "Featherless",
-    role: "Game Developer, Asset & Sound Designer",
+    role: "Game Developer & Asset Designer",
     shortDescription:
       "A narrative-driven 2D adventure built for the UPCS Game Jam, following Ducky across dangerous lands guided by a missing father's journal.",
     overview:
       "Featherless was built for the UPCS Game Jam, a contest held at the University of the Philippines Cebu where teams developed, submitted, and presented their games live at an exhibition booth for judging.\n\nThe game follows Ducky, a young duck crossing dangerous lands to save a dying mother, guided only by a journal their missing father left behind. The further you go, the more the truth unravels. It's not about monsters or curses. It's about abandonment.",
     contributions: [
-      "Implemented backend game logic for enemy coordinates and spawn behavior in Lua with LÖVE2D.",
-      "Designed custom 2D pixel art sprites and visual assets for the game world.",
+      "Contributed backend game development logic in Lua with LÖVE2D.",
+      "Designed custom 2D pixel art assets and visual effects for the game world.",
       "Handled sound design and curated scene-by-scene audio to match the story's emotional tone.",
       "Collaborated during the UPCS Game Jam at UP Cebu and presented Featherless live at the exhibition booth for judging.",
     ],
