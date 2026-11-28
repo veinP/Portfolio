@@ -549,15 +549,19 @@ export const projects: ProjectItem[] = [
     ],
     categories: ["Project Management", "Software Development"],
     filterMatches: ["Project Management", "Software Development"],
-    thumbnail: "/images/projects/mediserve-cover.svg",
+    thumbnail: "/images/projects/mediserve-cover.png",
+    thumbnailFit: "contain",
     screenshots: [
       {
-        src: "/images/projects/mediserve-cover.svg",
-        alt: "MediServe community health portal placeholder",
-        caption: "Replace with MediServe portal screenshots or logo.",
-        isPlaceholder: true,
+        src: "/images/projects/mediserve-cover.png",
+        alt: "MediServe community health portal brand cover",
+        caption: "MediServe — Django barangay community health portal.",
+        isPlaceholder: false,
       },
     ],
+    links: {
+      demo: "https://csit327-g5-mediserve.onrender.com/accounts/login/",
+    },
     isPrimaryPM: true,
   },
 ];
