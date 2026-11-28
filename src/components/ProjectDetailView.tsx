@@ -73,9 +73,13 @@ export function ProjectDetailView({
                   href={project.links.demo}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-sm bg-mustard px-4 py-2.5 text-sm font-bold text-charcoal transition-colors hover:bg-mustard-hover"
+                  className="inline-flex items-center gap-2 rounded-sm bg-mustard px-5 py-2.5 text-sm font-bold text-charcoal transition-all hover:bg-mustard-hover active:scale-[0.98]"
                 >
-                  <span>Live Demo</span>
+                  <span
+                    aria-hidden="true"
+                    className="h-2 w-2 rounded-full bg-charcoal"
+                  />
+                  <span>Try Our Live Website</span>
                   <ExternalLink className="h-4 w-4" aria-hidden="true" />
                 </a>
               )}

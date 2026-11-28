@@ -181,9 +181,13 @@ export function PortfolioSection() {
                           href={project.links.demo}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1.5 rounded-sm bg-mustard px-3 py-1.5 text-xs font-bold text-charcoal transition-colors hover:bg-mustard-hover"
+                          className="inline-flex items-center gap-1.5 rounded-sm bg-mustard px-3 py-1.5 text-xs font-bold text-charcoal transition-all hover:bg-mustard-hover active:scale-[0.98]"
                         >
-                          <span>Live Site</span>
+                          <span
+                            aria-hidden="true"
+                            className="h-1.5 w-1.5 rounded-full bg-charcoal"
+                          />
+                          <span>Try Live Website</span>
                           <ExternalLink
                             className="h-3.5 w-3.5"
                             aria-hidden="true"
