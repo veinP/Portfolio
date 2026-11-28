@@ -187,7 +187,9 @@ export function PortfolioSection() {
                             aria-hidden="true"
                             className="h-1.5 w-1.5 rounded-full bg-charcoal"
                           />
-                          <span>Try Live Website</span>
+                          <span>
+                            {project.links.demoCardLabel ?? "Try Live Website"}
+                          </span>
                           <ExternalLink
                             className="h-3.5 w-3.5"
                             aria-hidden="true"

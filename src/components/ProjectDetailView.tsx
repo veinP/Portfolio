@@ -79,7 +79,9 @@ export function ProjectDetailView({
                     aria-hidden="true"
                     className="h-2 w-2 rounded-full bg-charcoal"
                   />
-                  <span>Try Our Live Website</span>
+                  <span>
+                    {project.links.demoLabel ?? "Try Our Live Website"}
+                  </span>
                   <ExternalLink className="h-4 w-4" aria-hidden="true" />
                 </a>
               )}

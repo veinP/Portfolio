@@ -64,6 +64,8 @@ export interface ProjectItem {
   links?: {
     github?: string;
     demo?: string;
+    demoLabel?: string;
+    demoCardLabel?: string;
   };
   isPrimaryPM?: boolean;
   year?: string;
@@ -423,6 +425,11 @@ export const projects: ProjectItem[] = [
       title: "Featherless — Gameplay Demo (UPCS Game Jam)",
       caption:
         "Gameplay walkthrough of Featherless created for the UPCS Game Jam.",
+    },
+    links: {
+      demo: "https://veinp.itch.io/featherless",
+      demoLabel: "Play Featherless on itch.io",
+      demoCardLabel: "Play on itch.io",
     },
   },
 ];
